@@ -1,0 +1,16 @@
+0 [GEN] tentando enviar pacote id=0 payload=17
+0 [GEN] pacote id=0 enviado
+0 [DRV] pacote retirado da mailbox, id=0 payload=17
+15000 [GEN] tentando enviar pacote id=1 payload=13
+15000 [GEN] pacote id=1 enviado
+15000 [DRV] pacote retirado da mailbox, id=1 payload=13
+30000 [GEN] tentando enviar pacote id=2 payload=13
+30000 [GEN] pacote id=2 enviado
+30000 [DRV] pacote retirado da mailbox, id=2 payload=13
+45000 [GEN] tentando enviar pacote id=3 payload=11
+45000 [GEN] pacote id=3 enviado
+45000 [DRV] pacote retirado da mailbox, id=3 payload=11
+60000 [GEN] tentando enviar pacote id=4 payload=18
+60000 [GEN] pacote id=4 enviado
+60000 [DRV] pacote retirado da mailbox, id=4 payload=18
+75000 [GEN] producao de mensagens terminada

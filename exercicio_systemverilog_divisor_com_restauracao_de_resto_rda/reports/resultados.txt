@@ -1,0 +1,29 @@
+300000 | 100 /   7 | q= 14 r=  2 (esperado q= 14 r=  2) | PASS
+570000 | 255 /   5 | q= 51 r=  0 (esperado q= 51 r=  0) | PASS
+840000 |   1 /   1 | q=  1 r=  0 (esperado q=  1 r=  0) | PASS
+1110000 |   0 /   9 | q=  0 r=  0 (esperado q=  0 r=  0) | PASS
+1380000 |   9 /   9 | q=  1 r=  0 (esperado q=  1 r=  0) | PASS
+1650000 |   7 /  10 | q=  0 r=  7 (esperado q=  0 r=  7) | PASS
+1920000 | 200 /  13 | q= 15 r=  5 (esperado q= 15 r=  5) | PASS
+1950000 |  37 /   0 | divisao por zero, erro=1 | PASS
+2220000 | 239 / 194 | q=  1 r= 45 (esperado q=  1 r= 45) | PASS
+2490000 |  55 /  63 | q=  0 r= 55 (esperado q=  0 r= 55) | PASS
+2760000 | 220 /  23 | q=  9 r= 13 (esperado q=  9 r= 13) | PASS
+3030000 | 147 /  25 | q=  5 r= 22 (esperado q=  5 r= 22) | PASS
+3300000 |  36 / 199 | q=  0 r= 36 (esperado q=  0 r= 36) | PASS
+3570000 | 160 / 159 | q=  1 r=  1 (esperado q=  1 r=  1) | PASS
+3840000 | 180 /  20 | q=  9 r=  0 (esperado q=  9 r=  0) | PASS
+4110000 | 194 /  33 | q=  5 r= 29 (esperado q=  5 r= 29) | PASS
+4380000 | 216 / 235 | q=  0 r=216 (esperado q=  0 r=216) | PASS
+4650000 |  94 / 121 | q=  0 r= 94 (esperado q=  0 r= 94) | PASS
+4920000 |   6 / 244 | q=  0 r=  6 (esperado q=  0 r=  6) | PASS
+5190000 | 236 /  67 | q=  3 r= 35 (esperado q=  3 r= 35) | PASS
+5460000 | 130 /  56 | q=  2 r= 18 (esperado q=  2 r= 18) | PASS
+5730000 | 147 / 150 | q=  0 r=147 (esperado q=  0 r=147) | PASS
+6000000 | 116 / 174 | q=  0 r=116 (esperado q=  0 r=116) | PASS
+6270000 |  42 /  55 | q=  0 r= 42 (esperado q=  0 r= 42) | PASS
+6540000 | 224 /  20 | q= 11 r=  4 (esperado q= 11 r=  4) | PASS
+6810000 | 254 / 176 | q=  1 r= 78 (esperado q=  1 r= 78) | PASS
+7080000 | 229 /  99 | q=  2 r= 31 (esperado q=  2 r= 31) | PASS
+7350000 | 212 / 219 | q=  0 r=212 (esperado q=  0 r=212) | PASS
+RESULTADO: 28/28 testes OK

@@ -1,0 +1,13 @@
+140000 | 100 /   7 | q= 14 r=  2 (esperado q= 14 r=  2) | PASS
+250000 | 255 /   5 | q= 51 r=  0 (esperado q= 51 r=  0) | PASS
+360000 |   1 /   1 | q=  1 r=  0 (esperado q=  1 r=  0) | PASS
+470000 |   0 /   9 | q=  0 r=  0 (esperado q=  0 r=  0) | PASS
+580000 |   9 /   9 | q=  1 r=  0 (esperado q=  1 r=  0) | PASS
+690000 |   7 /  10 | q=  0 r=  7 (esperado q=  0 r=  7) | PASS
+800000 | 200 /  13 | q= 15 r=  5 (esperado q= 15 r=  5) | PASS
+910000 | 128 /   2 | q= 64 r=  0 (esperado q= 64 r=  0) | PASS
+1020000 | 255 / 255 | q=  1 r=  0 (esperado q=  1 r=  0) | PASS
+1130000 |  81 /   9 | q=  9 r=  0 (esperado q=  9 r=  0) | PASS
+1240000 | 250 /  16 | q= 15 r= 10 (esperado q= 15 r= 10) | PASS
+1270000 |  37 /   0 | divisao por zero, erro=1 | PASS
+RESULTADO: 12/12 testes OK

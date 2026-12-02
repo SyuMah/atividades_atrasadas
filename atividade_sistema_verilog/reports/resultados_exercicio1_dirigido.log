@@ -1,0 +1,13 @@
+ 40000 | a=  3 b=  4 en=1 | p=   12 esperado=   12 | PASS
+ 60000 | a=255 b=255 en=1 | p=65025 esperado=65025 | PASS
+ 80000 | a=  0 b=200 en=1 | p=    0 esperado=    0 | PASS
+100000 | a=100 b=100 en=0 | p=    0 esperado=    0 | PASS
+120000 | a= 15 b= 15 en=1 | p=  225 esperado=  225 | PASS
+140000 | a=  1 b=  1 en=1 | p=    1 esperado=    1 | PASS
+160000 | a=128 b=  2 en=1 | p=  256 esperado=  256 | PASS
+180000 | a= 77 b=  0 en=0 | p=  256 esperado=  256 | PASS
+200000 | a=200 b=  3 en=1 | p=  600 esperado=  600 | PASS
+220000 | a=255 b=  1 en=1 | p=  255 esperado=  255 | PASS
+240000 | a= 16 b= 16 en=1 | p=  256 esperado=  256 | PASS
+260000 | a= 99 b= 99 en=0 | p=  256 esperado=  256 | PASS
+RESULTADO: 12/12 testes OK

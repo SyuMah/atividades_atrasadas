@@ -1,0 +1,13 @@
+UVM_INFO add_scoreboard.sv(44) @ 215: uvm_test_top.env.scoreboard [SCB] Lote 1: 10 dados na fifo, iniciando verificacao
+UVM_ERROR add_scoreboard.sv(36) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0xxxxxxxxx, carry_o=x but got result=0x000000xx, carry_o=x
+UVM_INFO add_scoreboard.sv(44) @ 415: uvm_test_top.env.scoreboard [SCB] Lote 2: 10 dados na fifo, iniciando verificacao
+UVM_INFO add_scoreboard.sv(44) @ 615: uvm_test_top.env.scoreboard [SCB] Lote 3: 10 dados na fifo, iniciando verificacao
+UVM_ERROR add_scoreboard.sv(36) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000016b, carry_o=0 but got result=0x0000006b, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000010b, carry_o=0 but got result=0x0000000b, carry_o=1
+UVM_INFO add_scoreboard.sv(44) @ 815: uvm_test_top.env.scoreboard [SCB] Lote 4: 10 dados na fifo, iniciando verificacao
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000010d, carry_o=0 but got result=0x0000000d, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000129, carry_o=0 but got result=0x00000029, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000012f, carry_o=0 but got result=0x0000002f, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000172, carry_o=0 but got result=0x00000072, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000166, carry_o=0 but got result=0x00000066, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000018a, carry_o=0 but got result=0x0000008a, carry_o=1

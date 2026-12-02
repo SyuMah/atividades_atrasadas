@@ -1,0 +1,844 @@
+xrun(64): 26.03-s005: (c) Copyright 1995-2026 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	26.03-s005: Started on Dec 02, 2026 at 01:47:54 -03
+xrun
+	-64bit
+	-sv
+	-uvm
+	soma_if.sv
+	soma.sv
+	top_tb.sv
+	-f files.f
+		soma_if.sv
+		soma.sv
+		top_tb.sv
+		add_item.sv
+		add_sequencer.sv
+		add_sequence.sv
+		add_driver.sv
+		add_monitor.sv
+		add_agent.sv
+		add_scoreboard.sv
+		add_env.sv
+		add_test.sv
+	-access +rwc
+	-xmlibdirname /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/exercicio/work/xcelium.d
+	-l /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/exercicio/reports/simulacao.log
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmvlog: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xmvlog: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+file: soma_if.sv
+interface soma_if (input logic clk, input logic rst_n); // A interface é sincronizada por um clk
+                |
+xmvlog: *W,RECOME (soma_if.sv,2|16): recompiling design unit worklib.soma_if:sv.
+	First compiled from line 2 of soma_if.sv.
+file: soma.sv
+module soma (
+          |
+xmvlog: *W,RECOME (soma.sv,2|10): recompiling design unit worklib.soma:sv.
+	First compiled from line 2 of soma.sv.
+file: top_tb.sv
+module top_tb;
+            |
+xmvlog: *W,RECOME (top_tb.sv,8|12): recompiling design unit worklib.top_tb:sv.
+	First compiled from line 8 of top_tb.sv.
+file: add_scoreboard.sv
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 13
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmelab: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xmelab: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.uvm_pkg:sv (package)
+		worklib.cdns_uvmapi:svp (package)
+		worklib.cdns_assert2uvm_pkg:sv (package)
+		worklib.cdns_uvm_pkg:sv (package)
+		worklib.$unit_0x5d737cba:compilation_unit (compilation_unit)
+		worklib.top_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+DEFINE std       ./STD
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xmvlog_cg: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+		worklib.soma:sv <0x273fc891>
+			streams:   3, words:  1595
+		worklib.soma_if:sv <0x3828e11d>
+			streams: 598, words: 661956
+		worklib.cdns_uvm_pkg:sv <0x5b944b89>
+			streams: 172, words: 270882
+		worklib.cdns_uvmapi:svp <0x1fcca4bc>
+			streams:  27, words: 30102
+		worklib.cdns_assert2uvm_pkg:sv <0x1f9d3d80>
+			streams:   3, words:  1697
+		worklib.uvm_pkg:sv <0x656bdcb3>
+			streams: 4534, words: 7113953
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                        Instances  Unique
+		Modules:                        2       2
+		Interfaces:                     1       1
+		Verilog packages:               4       4
+		Registers:                 14,046  10,218
+		Scalar wires:                   2       -
+		Named events:                   4      12
+		Always blocks:                  2       2
+		Initial blocks:               291     158
+		Clocking blocks:                1       1
+		Clocking items:                 4       4
+		Parallel blocks:               26      27
+		Pseudo assignments:             2       -
+		Assertions:                     2       2
+		Covergroup Instances:           0       1
+		Compilation units:              1       1
+		SV Class declarations:        201     314
+		SV Class specializations:     386     386
+		Process Clocks:                 1       1
+	Writing initial simulation snapshot: worklib.top_tb:sv
+DEFINE std       ./STD
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xmsim: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xmsim: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+Loading snapshot worklib.top_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /tools/cadence/XCELIUM2603/tools/xcelium/files/xmsimrc
+xcelium> source /tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+----------------------------------------------------------------
+CDNS-UVM-1.1d (26.03-s005)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test add_test...
+UVM_INFO add_sequence.sv(73) @ 0: uvm_test_top.env.agent.sequencer@@seq [MASTER] Iniciando a execucao da sequence Pai...
+UVM_INFO add_sequence.sv(77) @ 0: uvm_test_top.env.agent.sequencer@@seq [MASTER] Chamando constrained_sequence (1 vez)
+UVM_INFO add_monitor.sv(27) @ 5: uvm_test_top.env.agent.monitor [MON] RESET
+UVM_INFO add_monitor.sv(27) @ 15: uvm_test_top.env.agent.monitor [MON] RESET
+UVM_INFO add_driver.sv(23) @ 15: uvm_test_top.env.agent.driver [DRV] RESET
+UVM_INFO add_driver.sv(34) @ 25: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000024, b=0x00000073 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 25: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000024, b=0x00000073 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 35: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000xx, b=0x000000xx -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 35: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000006a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 35: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000006a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 45: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000005a, b=0x00000065 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 45: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000005a, b=0x00000065 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 55: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000006a, b=0x00000055 -> result=0x000000bf, carry_o=0
+UVM_INFO add_driver.sv(34) @ 55: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000016, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 55: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000016, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 65: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000004a, b=0x00000041 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 65: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000004a, b=0x00000041 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 75: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000016, b=0x00000023 -> result=0x00000039, carry_o=0
+UVM_INFO add_driver.sv(34) @ 75: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000001a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 75: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000001a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 85: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000024, b=0x00000035 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 85: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000024, b=0x00000035 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 95: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000001a, b=0x00000055 -> result=0x0000006f, carry_o=0
+UVM_INFO add_driver.sv(34) @ 95: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000038, b=0x0000006d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 95: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000038, b=0x0000006d -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 105: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000026, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 105: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000026, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 115: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000038, b=0x0000006d -> result=0x000000a5, carry_o=0
+UVM_INFO add_driver.sv(34) @ 115: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 115: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000014, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 125: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000022, b=0x00000063 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 125: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000022, b=0x00000063 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 135: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000014, b=0x0000003f -> result=0x00000053, carry_o=0
+UVM_INFO add_driver.sv(34) @ 135: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000003a, b=0x00000063 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 135: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000003a, b=0x00000063 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 145: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000050, b=0x00000053 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 145: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000050, b=0x00000053 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 155: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000003a, b=0x00000063 -> result=0x0000009d, carry_o=0
+UVM_INFO add_driver.sv(34) @ 155: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000040, b=0x00000067 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 155: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000040, b=0x00000067 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 165: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000078, b=0x00000053 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 165: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000078, b=0x00000053 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 175: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000040, b=0x00000067 -> result=0x000000a7, carry_o=0
+UVM_INFO add_driver.sv(34) @ 175: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000003e, b=0x0000004f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 175: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000003e, b=0x0000004f -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 185: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x00000001 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 185: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000014, b=0x00000001 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 195: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000003e, b=0x0000004f -> result=0x0000008d, carry_o=0
+UVM_INFO add_driver.sv(34) @ 195: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000020, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 195: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000020, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 205: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000004, b=0x0000005b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 205: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000004, b=0x0000005b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 215: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000020, b=0x00000023 -> result=0x00000043, carry_o=0
+UVM_INFO add_scoreboard.sv(44) @ 215: uvm_test_top.env.scoreboard [SCB] Lote 1: 10 dados na fifo, iniciando verificacao
+UVM_ERROR add_scoreboard.sv(36) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0xxxxxxxxx, carry_o=x but got result=0x000000xx, carry_o=x
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 215: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_driver.sv(34) @ 215: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000070, b=0x0000007f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 215: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000070, b=0x0000007f -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 225: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000006a, b=0x00000019 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 225: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000006a, b=0x00000019 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 235: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000070, b=0x0000007f -> result=0x000000ef, carry_o=0
+UVM_INFO add_driver.sv(34) @ 235: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000068, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 235: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000068, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 245: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000078, b=0x00000047 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 245: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000078, b=0x00000047 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 255: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000068, b=0x0000003f -> result=0x000000a7, carry_o=0
+UVM_INFO add_driver.sv(34) @ 255: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000003a, b=0x00000045 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 255: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000003a, b=0x00000045 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 265: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000020, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 265: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000020, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 275: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000003a, b=0x00000045 -> result=0x0000007f, carry_o=0
+UVM_INFO add_driver.sv(34) @ 275: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000008, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 275: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000008, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 285: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x0000002b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 285: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000014, b=0x0000002b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 295: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000008, b=0x00000075 -> result=0x0000007d, carry_o=0
+UVM_INFO add_driver.sv(34) @ 295: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000003a, b=0x00000015 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 295: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000003a, b=0x00000015 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 305: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000054, b=0x00000051 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 305: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000054, b=0x00000051 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 315: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000003a, b=0x00000015 -> result=0x0000004f, carry_o=0
+UVM_INFO add_driver.sv(34) @ 315: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000010, b=0x00000003 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 315: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000010, b=0x00000003 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 325: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000046, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 325: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000046, b=0x0000002d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 335: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000010, b=0x00000003 -> result=0x00000013, carry_o=0
+UVM_INFO add_driver.sv(34) @ 335: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000066, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 335: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000066, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 345: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000078, b=0x00000009 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 345: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000078, b=0x00000009 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 355: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000066, b=0x00000055 -> result=0x000000bb, carry_o=0
+UVM_INFO add_driver.sv(34) @ 355: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000005c, b=0x00000071 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 355: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000005c, b=0x00000071 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 365: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000040, b=0x0000005b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 365: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000040, b=0x0000005b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 375: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000005c, b=0x00000071 -> result=0x000000cd, carry_o=0
+UVM_INFO add_driver.sv(34) @ 375: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000001c, b=0x00000069 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 375: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000001c, b=0x00000069 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 385: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000006e, b=0x0000003b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 385: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000006e, b=0x0000003b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 395: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000001c, b=0x00000069 -> result=0x00000085, carry_o=0
+UVM_INFO add_driver.sv(34) @ 395: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000000e, b=0x00000059 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 395: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000000e, b=0x00000059 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 405: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x0000004b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 405: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000014, b=0x0000004b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 415: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000000e, b=0x00000059 -> result=0x00000067, carry_o=0
+UVM_INFO add_scoreboard.sv(44) @ 415: uvm_test_top.env.scoreboard [SCB] Lote 2: 10 dados na fifo, iniciando verificacao
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 415: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_driver.sv(34) @ 415: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000042, b=0x00000037 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 415: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000042, b=0x00000037 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 425: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000064, b=0x0000007d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 425: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000064, b=0x0000007d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 435: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000042, b=0x00000037 -> result=0x00000079, carry_o=0
+UVM_INFO add_driver.sv(34) @ 435: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000032, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 435: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000032, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 445: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000076, b=0x0000002f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 445: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000076, b=0x0000002f -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 455: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000032, b=0x00000023 -> result=0x00000055, carry_o=0
+UVM_INFO add_driver.sv(34) @ 455: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000068, b=0x0000003d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 455: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000068, b=0x0000003d -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 465: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000006, b=0x00000059 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 465: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x00000006, b=0x00000059 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 475: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000068, b=0x0000003d -> result=0x000000a5, carry_o=0
+UVM_INFO add_driver.sv(34) @ 475: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000002c, b=0x00000071 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 475: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000002c, b=0x00000071 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 485: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000004a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 485: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000004a, b=0x00000055 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 495: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000002c, b=0x00000071 -> result=0x0000009d, carry_o=0
+UVM_INFO add_driver.sv(34) @ 495: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000006c, b=0x00000013 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 495: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000006c, b=0x00000013 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 505: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000007a, b=0x00000067 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 505: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000007a, b=0x00000067 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 515: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000006c, b=0x00000013 -> result=0x0000007f, carry_o=0
+UVM_INFO add_driver.sv(34) @ 515: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000001e, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(52) @ 515: uvm_test_top.env.agent.sequencer@@c_seq [SEQ] Generated: a=0x0000001e, b=0x00000023 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(82) @ 515: uvm_test_top.env.agent.sequencer@@seq [MASTER] Chamando add_sequence (1 vez)
+UVM_INFO add_driver.sv(34) @ 525: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000084, b=0x000000d4 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 525: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000084, b=0x000000d4 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 535: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000001e, b=0x00000023 -> result=0x00000041, carry_o=0
+UVM_INFO add_driver.sv(34) @ 535: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000089, b=0x0000001e -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 535: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000089, b=0x0000001e -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 545: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000011, b=0x000000f8 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 545: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000011, b=0x000000f8 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 555: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000089, b=0x0000001e -> result=0x000000a7, carry_o=0
+UVM_INFO add_driver.sv(34) @ 555: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000003c, b=0x00000020 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 555: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000003c, b=0x00000020 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 565: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000001a, b=0x0000000f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 565: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000001a, b=0x0000000f -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 575: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000003c, b=0x00000020 -> result=0x0000005c, carry_o=0
+UVM_INFO add_driver.sv(34) @ 575: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000008a, b=0x000000e1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 575: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000008a, b=0x000000e1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 585: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x0000001d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 585: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000014, b=0x0000001d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 595: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000008a, b=0x000000e1 -> result=0x0000006b, carry_o=1
+UVM_INFO add_driver.sv(34) @ 595: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000082, b=0x00000089 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 595: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000082, b=0x00000089 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 605: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000011, b=0x000000d5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 605: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000011, b=0x000000d5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 615: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000082, b=0x00000089 -> result=0x0000000b, carry_o=1
+UVM_INFO add_scoreboard.sv(44) @ 615: uvm_test_top.env.scoreboard [SCB] Lote 3: 10 dados na fifo, iniciando verificacao
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_ERROR add_scoreboard.sv(36) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000016b, carry_o=0 but got result=0x0000006b, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 615: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000010b, carry_o=0 but got result=0x0000000b, carry_o=1
+UVM_INFO add_driver.sv(34) @ 615: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000008f, b=0x0000007e -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 615: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000008f, b=0x0000007e -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 625: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000023, b=0x00000004 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 625: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000023, b=0x00000004 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 635: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000008f, b=0x0000007e -> result=0x0000000d, carry_o=1
+UVM_INFO add_driver.sv(34) @ 635: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000b4, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 635: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000b4, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 645: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000062, b=0x0000006a -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 645: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000062, b=0x0000006a -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 655: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000b4, b=0x00000075 -> result=0x00000029, carry_o=1
+UVM_INFO add_driver.sv(34) @ 655: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000008a, b=0x000000a5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 655: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000008a, b=0x000000a5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 665: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000f9, b=0x0000001e -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 665: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000f9, b=0x0000001e -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 675: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000008a, b=0x000000a5 -> result=0x0000002f, carry_o=1
+UVM_INFO add_driver.sv(34) @ 675: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000cd, b=0x000000a5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 675: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000cd, b=0x000000a5 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 685: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000007d, b=0x000000fc -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 685: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000007d, b=0x000000fc -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 695: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000cd, b=0x000000a5 -> result=0x00000072, carry_o=1
+UVM_INFO add_driver.sv(34) @ 695: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000010, b=0x000000ec -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 695: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000010, b=0x000000ec -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 705: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000024, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 705: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000024, b=0x00000075 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 715: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000010, b=0x000000ec -> result=0x000000fc, carry_o=0
+UVM_INFO add_driver.sv(34) @ 715: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000c5, b=0x000000a1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 715: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000c5, b=0x000000a1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 725: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000009f, b=0x000000f6 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 725: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000009f, b=0x000000f6 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 735: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000c5, b=0x000000a1 -> result=0x00000066, carry_o=1
+UVM_INFO add_driver.sv(34) @ 735: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000005c, b=0x0000008a -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 735: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000005c, b=0x0000008a -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 745: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000de, b=0x000000f0 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 745: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000de, b=0x000000f0 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 755: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000005c, b=0x0000008a -> result=0x000000e6, carry_o=0
+UVM_INFO add_driver.sv(34) @ 755: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000000, b=0x00000018 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 755: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000000, b=0x00000018 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 765: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000004e, b=0x000000f2 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 765: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000004e, b=0x000000f2 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 775: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000000, b=0x00000018 -> result=0x00000018, carry_o=0
+UVM_INFO add_driver.sv(34) @ 775: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000e3, b=0x000000a7 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 775: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000e3, b=0x000000a7 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 785: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000008d, b=0x00000013 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 785: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000008d, b=0x00000013 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 795: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000e3, b=0x000000a7 -> result=0x0000008a, carry_o=1
+UVM_INFO add_driver.sv(34) @ 795: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000002f, b=0x000000ab -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 795: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000002f, b=0x000000ab -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 805: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000018, b=0x00000083 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 805: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000018, b=0x00000083 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 815: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000002f, b=0x000000ab -> result=0x000000da, carry_o=0
+UVM_INFO add_scoreboard.sv(44) @ 815: uvm_test_top.env.scoreboard [SCB] Lote 4: 10 dados na fifo, iniciando verificacao
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000010d, carry_o=0 but got result=0x0000000d, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000129, carry_o=0 but got result=0x00000029, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000012f, carry_o=0 but got result=0x0000002f, carry_o=1
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000172, carry_o=0 but got result=0x00000072, carry_o=1
+UVM_INFO add_scoreboard.sv(32) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x00000166, carry_o=0 but got result=0x00000066, carry_o=1
+UVM_INFO add_scoreboard.sv(32) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_scoreboard.sv(32) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_ERROR add_scoreboard.sv(36) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction FAILED! Expected result=0x0000018a, carry_o=0 but got result=0x0000008a, carry_o=1
+UVM_INFO add_scoreboard.sv(32) @ 815: uvm_test_top.env.scoreboard [SCB] Transaction PASSED
+UVM_INFO add_driver.sv(34) @ 815: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000034, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 815: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000034, b=0x0000003f -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 825: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000058, b=0x00000060 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 825: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000058, b=0x00000060 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 835: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000034, b=0x0000003f -> result=0x00000073, carry_o=0
+UVM_INFO add_driver.sv(34) @ 835: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000009b, b=0x00000084 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 835: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000009b, b=0x00000084 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 845: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000d5, b=0x000000b3 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 845: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000d5, b=0x000000b3 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 855: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x0000009b, b=0x00000084 -> result=0x0000001f, carry_o=1
+UVM_INFO add_driver.sv(34) @ 855: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000c5, b=0x000000c8 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 855: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000c5, b=0x000000c8 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 865: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000eb, b=0x00000058 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 865: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000eb, b=0x00000058 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 875: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000c5, b=0x000000c8 -> result=0x0000008d, carry_o=1
+UVM_INFO add_driver.sv(34) @ 875: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000004, b=0x00000001 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 875: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000004, b=0x00000001 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 885: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000007, b=0x0000007b -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 885: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000007, b=0x0000007b -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 895: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000004, b=0x00000001 -> result=0x00000005, carry_o=0
+UVM_INFO add_driver.sv(34) @ 895: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000077, b=0x00000018 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 895: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000077, b=0x00000018 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 905: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000032, b=0x00000043 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 905: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000032, b=0x00000043 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 915: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000077, b=0x00000018 -> result=0x0000008f, carry_o=0
+UVM_INFO add_driver.sv(34) @ 915: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000051, b=0x0000008e -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 915: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000051, b=0x0000008e -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 925: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000018, b=0x000000e1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 925: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000018, b=0x000000e1 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 935: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000051, b=0x0000008e -> result=0x000000df, carry_o=0
+UVM_INFO add_driver.sv(34) @ 935: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000012, b=0x000000bb -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 935: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000012, b=0x000000bb -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 945: uvm_test_top.env.agent.driver [DRV] Driving: a=0x0000009d, b=0x00000040 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 945: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x0000009d, b=0x00000040 -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 955: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000012, b=0x000000bb -> result=0x000000cd, carry_o=0
+UVM_INFO add_driver.sv(34) @ 955: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000ff, b=0x00000022 -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 955: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000ff, b=0x00000022 -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 965: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000da, b=0x0000007a -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 965: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000da, b=0x0000007a -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 975: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x000000ff, b=0x00000022 -> result=0x00000021, carry_o=1
+UVM_INFO add_driver.sv(34) @ 975: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000014, b=0x000000bf -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 975: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000014, b=0x000000bf -> result=0x000000xx, carry_o=x
+UVM_INFO add_driver.sv(34) @ 985: uvm_test_top.env.agent.driver [DRV] Driving: a=0x00000067, b=0x0000004d -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 985: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x00000067, b=0x0000004d -> result=0x000000xx, carry_o=x
+UVM_INFO add_monitor.sv(41) @ 995: uvm_test_top.env.agent.monitor [MON] Monitored: a=0x00000014, b=0x000000bf -> result=0x000000d3, carry_o=0
+UVM_INFO add_driver.sv(34) @ 995: uvm_test_top.env.agent.driver [DRV] Driving: a=0x000000b4, b=0x0000009c -> result=0x000000xx, carry_o=x
+UVM_INFO add_sequence.sv(22) @ 995: uvm_test_top.env.agent.sequencer@@a_seq [SEQ] Generated: a=0x000000b4, b=0x0000009c -> result=0x000000xx, carry_o=x
+=== SIMULATION FINISHED ===
+Simulation complete via $finish(1) at time 1 US + 0
+./top_tb.sv:42         $finish;
+xcelium> exit
+TOOL:	xrun(64)	26.03-s005: Exiting on Dec 02, 2026 at 01:48:00 -03  (total: 00:00:06)

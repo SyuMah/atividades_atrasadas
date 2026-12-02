@@ -1,5 +1,5 @@
 xrun(64): 26.03-s005: (c) Copyright 1995-2026 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	26.03-s005: Started on Dec 02, 2026 at 02:04:34 -03
+TOOL:	xrun(64)	26.03-s005: Started on Dec 02, 2026 at 11:23:33 -03
 xrun
 	-64bit
 	-sv
@@ -164,6 +164,48 @@ xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cd
 INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
 |
 xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+DEFINE std       ./STD
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
+DEFINE synopsys  ./SYNOPSYS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,2): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/SYNOPSYS' (cds.lib command ignored).
+DEFINE ieee      ./IEEE
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,3): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/IEEE' (cds.lib command ignored).
+DEFINE ambit     ./AMBIT
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,4): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/AMBIT' (cds.lib command ignored).
+DEFINE vital_memory ./VITAL_MEMORY
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,5): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/VITAL_MEMORY' (cds.lib command ignored).
+DEFINE ncutils ./NCUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,6): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCUTILS' (cds.lib command ignored).
+DEFINE ncinternal ./NCINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,7): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCINTERNAL' (cds.lib command ignored).
+DEFINE ncmodels ./NCMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,8): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/NCMODELS' (cds.lib command ignored).
+DEFINE xmutils ./XMUTILS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,9): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMUTILS' (cds.lib command ignored).
+DEFINE xminternal ./XMINTERNAL
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,10): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMINTERNAL' (cds.lib command ignored).
+DEFINE xmmodels ./XMMODELS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,11): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/XMMODELS' (cds.lib command ignored).
+DEFINE cds_assertions ./CDS_ASSERTIONS
+|
+xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/CDS_ASSERTIONS' (cds.lib command ignored).
+INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
+|
+xrun: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
+Recompiling... reason: file '../frontend/memory_sequence.sv' is newer than expected.
+	expected: Wed Dec  2 02:04:33 2026
+	actual:   Wed Dec  2 11:23:29 2026
 DEFINE std       ./STD
 |
 xrun: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,1): cds.lib Invalid path '/tools/cadence/XCELIUM2603/tools/inca/files/STD' (cds.lib command ignored).
@@ -457,25 +499,17 @@ xmvlog_cg: *W,DLCPTH (/tools/cadence/XCELIUM2603/tools/inca/files/cdsvhdl.lib,12
 INCLUDE /tools/cadence/XCELIUM2309/tools/inca/files/cds.lib
 |
 xmvlog_cg: *W,DLCPTH (/home/aluno11/cds.lib,1): cds.lib No such file '/tools/cadence/XCELIUM2309/tools/inca/files/cds.lib' (cds.lib command ignored).
-		worklib.top:sv <0x6ace2cc7>
+		worklib.top:sv <0x46325f52>
 			streams:   1, words:   782
-		worklib.memory_pkg:sv <0x3cdaca31>
-			streams: 286, words: 281898
-		worklib.cdns_uvm_pkg:sv <0x535516fd>
-			streams: 172, words: 242177
-		worklib.cdns_uvmapi:svp <0x62bfb9e4>
-			streams:  27, words: 28341
-		worklib.cdns_assert2uvm_pkg:sv <0x170435f8>
-			streams:   3, words:  1590
-		worklib.uvm_pkg:sv <0x11ce740b>
-			streams: 4534, words: 6740448
+		worklib.memory_pkg:sv <0x18c8d461>
+			streams: 287, words: 281683
 	Building instance specific data structures.
 	Loading native compiled code:     .................... Done
 	Design hierarchy summary:
 		                        Instances  Unique
 		Modules:                        1       1
 		Verilog packages:               5       5
-		Registers:                 13,317  10,136
+		Registers:                 13,315  10,134
 		Named events:                   4      12
 		Initial blocks:               268     151
 		Parallel blocks:               26      27
@@ -548,30 +582,23 @@ CDNS-UVM-1.1d (26.03-s005)
       (Specify +UVM_NO_RELNOTES to turn off this notice)
 
 UVM_INFO @ 0: reporter [RNTST] Running test memory_test...
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(10) @ 0: reporter@@seq [SEQ] gerando 17 transacoes
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [0] READ  addr=13 data=0x55 delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [1] WRITE addr=33 data=0x7a delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [2] WRITE addr=57 data=0xeb delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [3] WRITE addr=28 data=0x18 delay=1
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [4] READ  addr=29 data=0xde delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [5] WRITE addr=62 data=0x8c delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [6] WRITE addr=7 data=0xc5 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [7] READ  addr=27 data=0x3a delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [8] READ  addr=7 data=0x5e delay=1
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [9] READ  addr=16 data=0xe3 delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [10] READ  addr=48 data=0xa5 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [11] READ  addr=11 data=0x9f delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [12] READ  addr=1 data=0xde delay=1
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [13] WRITE addr=63 data=0x0e delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [14] WRITE addr=53 data=0xf5 delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [15] READ  addr=55 data=0x71 delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(14) @ 0: reporter@@seq [SEQ] [16] WRITE addr=28 data=0x50 delay=1
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [read_transaction]  READ  addr=7 data=0x8e delay=0
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [read_transaction]  READ  addr=50 data=0xc8 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [read_transaction]  READ  addr=33 data=0x88 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [write_transaction] WRITE addr=54 data=0x46 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [read_transaction]  READ  addr=55 data=0x37 delay=2
-UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(14) @ 0: reporter@@pseq [POLY] [read_transaction]  READ  addr=51 data=0xda delay=1
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] READ address=13 delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] WRITE address=33 data=7a delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] WRITE address=57 data=eb delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] WRITE address=28 data=18 delay=1
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] READ address=29 delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] WRITE address=62 data=8c delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] WRITE address=7 data=c5 delay=2
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] READ address=27 delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] READ address=7 delay=1
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_sequence.sv(13) @ 0: reporter@@seq [MEM_SEQ] READ address=16 delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/memory_test.sv(13) @ 0: uvm_test_top [TEST] sequencia gerou 10 transacoes
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=read_transaction | READ address=7 delay=0
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=read_transaction | READ address=50 delay=2
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=read_transaction | READ address=33 delay=2
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=write_transaction | WRITE address=54 data=46 delay=2
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=read_transaction | READ address=55 delay=2
+UVM_INFO /prj/ci/workarea/aluno11/projetos/turma2/atividades_atrasadas/atividade_modelamento_de_estimulos/frontend/poly_sequence.sv(12) @ 0: reporter@@pseq [POLY] tipo=read_transaction | READ address=51 delay=1
 UVM_INFO /tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_objection.svh(1268) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
 
 --- UVM Report catcher Summary ---
@@ -587,16 +614,17 @@ Number of caught UVM_WARNING reports :    0
 --- UVM Report Summary ---
 
 ** Report counts by severity
-UVM_INFO :   26
+UVM_INFO :   19
 UVM_WARNING :    0
 UVM_ERROR :    0
 UVM_FATAL :    0
 ** Report counts by id
+[MEM_SEQ]    10
 [POLY]     6
 [RNTST]     1
-[SEQ]    18
+[TEST]     1
 [TEST_DONE]     1
 Simulation complete via $finish(1) at time 0 FS + 186
 /tools/cadence/XCELIUM2603/tools/methodology/UVM/CDNS-1.1d/sv/src/base/uvm_root.svh:457     $finish;
 xcelium> exit
-TOOL:	xrun(64)	26.03-s005: Exiting on Dec 02, 2026 at 02:04:37 -03  (total: 00:00:03)
+TOOL:	xrun(64)	26.03-s005: Exiting on Dec 02, 2026 at 11:23:43 -03  (total: 00:00:10)

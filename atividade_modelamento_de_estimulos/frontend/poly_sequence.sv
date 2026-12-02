@@ -4,14 +4,12 @@ class poly_sequence extends uvm_sequence #(memory_transaction);
     super.new(name);
   endfunction
   virtual task body();
-    memory_transaction tr;
-    write_transaction w;
-    read_transaction r;
-    repeat(6) begin
-      if($urandom_range(0,1)) begin w=write_transaction::type_id::create("w"); tr=w; end
-      else begin r=read_transaction::type_id::create("r"); tr=r; end
-      if(!tr.randomize()) `uvm_fatal("SEQ","randomize falhou")
-      `uvm_info("POLY",tr.convert2string(),UVM_LOW)
+    memory_transaction base_transaction;
+    repeat (6) begin
+      if ($urandom_range(0,1)==0) base_transaction=read_transaction::type_id::create("trans");
+      else base_transaction=write_transaction::type_id::create("trans");
+      if (!base_transaction.randomize()) `uvm_fatal("RAND","Falha ao randomizar a transacao")
+      `uvm_info("POLY",$sformatf("tipo=%s | %s",base_transaction.get_transaction_type(),base_transaction.convert2string()),UVM_MEDIUM)
     end
   endtask
 endclass

@@ -10,7 +10,13 @@ class memory_transaction extends uvm_sequence_item;
   function new(string name="memory_transaction");
     super.new(name);
   endfunction
+  virtual function string get_transaction_type();
+    return "memory_transaction";
+  endfunction
   virtual function string convert2string();
-    return $sformatf("%s addr=%0d data=0x%02h delay=%0d",write?"WRITE":"READ ",address,data,delay);
+    if (write)
+      return $sformatf("WRITE address=%0d data=%02h delay=%0d",address,data,delay);
+    else
+      return $sformatf("READ address=%0d delay=%0d",address,delay);
   endfunction
 endclass

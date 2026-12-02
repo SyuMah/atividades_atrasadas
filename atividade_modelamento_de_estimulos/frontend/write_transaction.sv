@@ -4,7 +4,7 @@ class write_transaction extends memory_transaction;
   function new(string name="write_transaction");
     super.new(name);
   endfunction
-  virtual function string convert2string();
-    return {"[write_transaction] ",super.convert2string()};
+  virtual function string get_transaction_type();
+    return "write_transaction";
   endfunction
 endclass

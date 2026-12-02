@@ -4,7 +4,7 @@ class read_transaction extends memory_transaction;
   function new(string name="read_transaction");
     super.new(name);
   endfunction
-  virtual function string convert2string();
-    return {"[read_transaction]  ",super.convert2string()};
+  virtual function string get_transaction_type();
+    return "read_transaction";
   endfunction
 endclass

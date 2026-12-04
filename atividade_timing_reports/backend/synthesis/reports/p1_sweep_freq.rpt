@@ -1,0 +1,13 @@
+period_ns    freq_MHz     slack_ps     status
+100          10.00        87419        MET
+50           20.00        37419        MET
+25           40.00        12419        MET
+15           66.67        2419         MET
+13           76.92        419          MET
+12.7         78.74        119          MET
+12.6         79.37        19           MET
+12.5         80.00        -81          VIOLATED
+12.4         80.65        -181         VIOLATED
+12           83.33        -581         VIOLATED
+10           100.00       -2581        VIOLATED
+Fmax: periodo minimo sem violacao = 12.6 ns (79.37 MHz)

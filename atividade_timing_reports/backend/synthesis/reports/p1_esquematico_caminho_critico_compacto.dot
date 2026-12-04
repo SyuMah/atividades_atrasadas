@@ -1,0 +1,22 @@
+digraph P {
+rankdir=LR;
+node [shape=box,fontname=Helvetica,fontsize=10];
+edge [fontname=Helvetica,fontsize=8];
+clk [shape=plaintext,label="clk (porta, relogio ideal)"];
+g0 [label="DFFHQX1\ncount_instr_reg[0]\nCK->Q R\natraso 245 ps\nchegada 245 ps"];
+g1 [label="ADDHX1\ninc_add_1559_34_g1249\nA->CO R\natraso 227 ps\nchegada 472 ps"];
+g2 [label="60 x ADDHX1\ninc_add_1559_34_g1248\na inc_add_1559_34_g1189\nB->CO R\natraso 185 ps cada\nchegada 11566 ps"];
+g3 [label="ADDHX1\ninc_add_1559_34_g1188\nB->CO R\natraso 183 ps\nchegada 11749 ps"];
+g4 [label="CLKXOR2X1\ninc_add_1559_34_g1187\nB->Y R\natraso 198 ps\nchegada 11947 ps"];
+g5 [label="MXI2X1\ng91689\nB->Y F\natraso 203 ps\nchegada 12150 ps"];
+g6 [label="NOR2X1\ng91211\nB->Y R\natraso 233 ps\nchegada 12383 ps"];
+g7 [label="DFFHQX1\ncount_instr_reg[63]\n- R\natraso 0 ps\nchegada 12383 ps"];
+clk -> g0 [style=dashed,color=blue,label="net clk"];
+g0 -> g1 [label="count_instr[0]\n6.8 fF, 150 ps"];
+g1 -> g2 [label="inc_add_1559_34_n_0\n3.5 fF, 88 ps"];
+g2 -> g3 [label="inc_add_1559_34_n_120\n3.5 fF, 88 ps"];
+g3 -> g4 [label="inc_add_1559_34_n_122\n3.3 fF, 84 ps"];
+g4 -> g5 [label="n_3109\n3.3 fF, 86 ps"];
+g5 -> g6 [label="n_537\n3.2 fF, 243 ps"];
+g6 -> g7 [label="n_913\n3.2 fF, 189 ps"];
+}
